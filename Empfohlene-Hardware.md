@@ -9,4 +9,4 @@
 |Wifi|802.11ac/Wave2|802.11ac/Wave2|802.11ac/Wave1|802.11ac/Wave2|802.11ac/Wave2|
 |Bänder|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|
 |Neupreis|€55|€70|€78|€80|€89|
-|Flashmethode|RAM-Boot+SSH{set:cellbgcolor:red}|FTP|SSH|seriell|Webinterface|
+|Flashmethode|RAM-Boot+SSH|FTP|SSH|seriell|Webinterface|
