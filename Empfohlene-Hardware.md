@@ -10,3 +10,6 @@
 |Bänder|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|2.4/5Ghz|
 |Neupreis|€55|€70|€78|€80|€89|
 |Flashmethode|RAM-Boot+SSH|FTP|SSH|seriell|Webinterface|
+
+
+
