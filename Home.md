@@ -1,1 +1,1 @@
-Welcome to the site-ffrgb wiki!
+- [Empfohlene Hardware](https://github.com/ffrgb/site-ffrgb/wiki/Empfohlene-Hardware)
