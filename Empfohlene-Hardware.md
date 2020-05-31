@@ -1,4 +1,4 @@
-|Abbildung        ||||||
+|Abbildung        |![](https://darmstadt.freifunk.net/images/routers/fritz1200.svg)|![](https://darmstadt.freifunk.net/images/routers/fritz4040.svg)|![](https://darmstadt.freifunk.net/images/routers/unifi_ac_lite.svg)|![](https://darmstadt.freifunk.net/images/routers/aruba_ap11.svg)|![](https://darmstadt.freifunk.net/images/routers/gl-b1300.svg)|
 |-------|-------|-------|-------|-------|-------|
 |Hersteller|AVM|AVM|Ubiquiti|Aruba|GL.iNet|
 |Modell|FRITZ!Repeater 1200|FRITZ!Box 4040|Unifi AC Lite|Instant On AP11|GL-B1300|
